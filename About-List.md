@@ -1,7 +1,0 @@
-📘 It's list of future TOP 15 demons that contains levels from TOP 1 to TOP 15 difficulty
-
-📗 The Impossible Levels List and opinions of level verifers were used during the placement
-
-📙 Placement is NOT 100% accurate!
-
-🔗 List - https://krokgg1.github.io/Upcoming-DemonList/
